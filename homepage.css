@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+
+.header {
+    background-color: #aa3724;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 35px;
+
+}
+
+.logo {
+
+    height: 60px;
+    width: auto;
+
+}
+
+.navbar-item {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+    color: #fff;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.nav-btn {
+    display: flex;
+    gap: 20px;
+
+}
+
+.nav-btn a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: 1px solid #fff;
+    /* outline color */
+    color: #fff;
+    text-transform: capitalize;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.nav-btn a:hover {
+    background-color: white;
+    color: #aa3724;
+    transition: 500ms
+;
+}

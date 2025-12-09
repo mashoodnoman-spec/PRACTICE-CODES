@@ -1,0 +1,35 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.header{
+    background-color:#aa3724;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.logo{
+    height: 60px;
+    width: auto;
+    padding: 10px 15px;
+}
+
+.nav-items{
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    font-size: 25Px ;
+    text-transform: capitalize  ;
+    color: #fff;
+}
+
+.nav-btn{
+align-items: center;
+    display: flex;
+    gap: 5px;
+}
